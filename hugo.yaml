@@ -15,6 +15,7 @@ services:
     limit: 50
 sitemap:
   changeFreq: "daily"
+enableRobotsTXT: true
 caches:
   images:
     dir: :cacheDir/images

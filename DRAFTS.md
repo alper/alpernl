@@ -21,6 +21,35 @@ It can use a bit more polish, but this was enough for me to move over from Obsid
 
 https://github.com/alper/notestream
 
+
+---
+
+Smart people who give a shit were as rare as hens teeth before AI and the curretn economic developments haven't exactly made it easier to find them.
+
+In fact attention and care are nothing if not my entire competitive advantage in my job and they will remain that way for the foreseeable future.
+
+https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/
+
+---
+
+With LLMs it's become easy to customize and unbundle personal software. Like here how Michel builds his own personal vesrion of Library thing. Or how I recently got off Obsidian by building my own Markdown document editor and browser.
+
+The only issue is that these are all fragmented experiences. Running a system like this at scale for a large number of users is still a relatively specialised skill, so either the larger properties will continue to persist, or we create open standards to build these applications on and all of our vibe coded book apps can talk to each other using AcitvityPub. I only care about the libraries of a handful of other people anyway.
+
+https://blog.zog.org/2026/11/saaspocalypse-exhibit-b.html
+
+---
+
+Duolingo is pure evil. My kids have picked up on it and I had stupidly deleted my account not having foreseen that this would happen. I recreated it and leveled through in Japanese and French just for kicks. Currently, I'm using it to refresh my Spanish a bit but the more I do it the more it sucks the joy out of learning a language.
+
+Don't get me wrong. There have been lots of improvemetns and the AI generated conversational lessons are potentially quite good. But what they have mostly improved on is to squeeze out every bit of engagement they can from the platform. The app has every possible tie-in to the phone, it sends everything it can back to them and it uses every trick you can imagine to get you to upgrade and to keep you engage.
+
+Particularly egregious I find the AI generated astroturfed notifications you get from your contacts.
+
+This kind of engagement casino was always going to be the endstation for B2C application design after Nir Eyal wrote his book. Every product team would do exactly the same as Duolingo has done if they had the skills and the resources to pull it off.
+
+https://isomorphism.xyz/blog/2025/duolingo/
+
 ---
 
 I have to reoad the World Federation of ADHD consensus statement in full but all the evidence continues to point in the direction we already knew. One of the most interesting points is that other than medication, the most positive intervention is doing sports.
@@ -81,7 +110,7 @@ Github Actions is horribly and unfixably broken, but small things like being abl
 
 https://hugovk.dev/blog/2026/lock-github-actions/
 
---- 
+---
 
 Theres' barely a point even in reviewing GTA VI. What is there to say even?
 
@@ -105,31 +134,31 @@ Adieu to Lobsters
 
 More to record this for myself than anything else, I'll write down and document the events that led me to be banned from the programming community Lobsters.
 
-The events For background: Lobsters is where a certain self-selected elite of the software engineering community hangs out. It describes itself as a garden party and it has a relatively well considered and deliberate tone.
+For background: [Lobsters](https://lobste.rs) is where a certain self-selected elite of the software engineering community hangs out. It describes itself as a [garden party](https://lobste.rs/about) and it has a relatively well considered and deliberate tone.
 
-My history on Lobsters has always been difficult. I like to shoot from the hip in discussions both off- and online. And Additionally I am culturally out of place there both as a manager among engineers (we value vastly different things) and as a European among Americans (we think vastly different things are normal).
+My history on the site has always been difficult. I like to shoot from the hip in chats both off- and online. Additionally I am culturally out of place there both as a manager among engineers and as a European among Americans.
 
-That difference in perspective had led to my standing on the site to be not so great more times than I can count. "Unkind" is a reporting flag on the website which is a concept that's alien to most Europeans. From an American perspective almost everything we do here is unkind.
+That difference in perspective had led to my account losing its standing more times than I can count. "Unkind" is a reporting flag on the website and it's a very American speficic notion that most Europeans would not get. For an American most social interactions in Germany would be ‘unkind’.
 
-At the same time the site and all of its denizens has been having a bit of an existential crisis the past year or so. Software engineers, already not really known for not taking themselves too seriously, have not been taking their profession being automated away and devalued very well. The site has reflected the identity crisis both in its tone and contents as well as in its moderation policy.
+At the same time the site and its denizens has been having an existential crisis over the past year. Software engineers, already rather prone to take themselves too seriously, have not been taking their profession being automated away and devalued very well. The site has reflected this identity crisis both in its contents as well as in its moderation policy.
 
-It's not particularly relevant to my case, just to say that moderation on that particular website always has been very heavy but understandably so. I would not want to be responsible for the moderation of any significant web property.
+It's not particularly relevant to my case, just to say that moderation on Lobsters always has been heady. It is not a responsibility that I would like to have and as such I sympathise with it.
 
-Now to my case. I was banned for bigotry and I'm fine by that.
+Now to my case. I was banned for “bigotry” and I'm fine by that.
 
-	•	There was a massive PHP security breach.
-	•	The proof of concept video for the exploit is questionable, as videos from the depths of cybersecurity often are.
-	•	This particular video featured a dancing anime female child prominently overlaid on top of it.
-	•	I commented and remarked that I objected to this 'normalization of paedophilia' on display.
-	•	At that point I was banned for bigotry.
+What happened:
 
-Now it can be debated whether the use of Moe promotes the sexualization of children. I certainly believe it does. This is something it's possible to be of different opinions on. As such I won't be spending any energy appealing this ban (other than documenting it here, because as time passes details on these things inevitably become murky).
+* There was a massive PHP security breach.
+* The proof of concept video for the exploit is questionable, as videos from the depths of cybersecurity often are.
+* This particular video featured a dancing anime female child prominently overlaid on top of it.
+* I commented and remarked that I objected to this ‘normalization of paedophilia’ on display.
+* At that point I was banned for “bigotry”.
 
-If these people consider my opinion to be bigotry then I'm more than happy to be called a bigot.
+Now it can be debated whether the use of [Moe](https://en.wikipedia.org/wiki/Moe_(slang)) promotes the sexualization of children. I believe it does. This is something it's possible to be of different opinions on and it's very much context-dependent. As such I won't be spending any energy appealing this ban other than documenting it here, because as time passes details on these things inevitably become murky.
 
-Just to think though, wouldn't you think it weird to be at a garden party having beers with a bunch of adults and then some people come in displaying images of prepubescent girls prominently. Wouldn't that be weird??
+If the people on Lobsters consider this opinion to be bigotry then I'm more than happy to be a bigot to them.
 
-4/11/2026
+Just to use their own analogy though: Wouldn't you think it weird to be at a garden party having beers and professional conversations with a bunch of adult (mostly) men and then somebody comes in with a display of images of prepubescent girls. Wouldn't that be weird and questionable?
 
 ---
 
@@ -256,6 +285,8 @@ RSS:
 * https://drewdevault.com/blog/index.xml
 * https://redmonk.com/sogrady/2026/09/16/new-new-kingmakers/
 * https://fzakaria.com
+* https://isomorphism.xyz/
+* https://amble.blog
 
 ---
 
