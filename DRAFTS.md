@@ -1,4 +1,15 @@
 
+
+---
+
+Goodreads has always been severely neglected and quite frankly a shit website. So it's probably for the better for everybody if the thing is sunsetted or slopped to hell.
+
+The only question is where to move our stuff. Some people say Hardcover, but if I want to keep up with some people I know, I think the destination is going to have to be Storygraph? Or are there promising options for this in ActivityPub/AtProto?
+
+https://goodereader.com/blog/amazon-news/the-entire-seattle-based-goodreads-engineering-team-has-been-laid-off
+
+---
+
 just like AI isnt responsubel for the wave of firings, its also not responsible for thr slee of cubersttacks
 
 https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy
