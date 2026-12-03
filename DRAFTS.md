@@ -2,6 +2,18 @@
 
 ---
 
+I have to reoad the World Federation of ADHD consensus statement in full but all the evidence continues to point in the direction we already knew. One of the most interesting points is that other than medication, the most positive intervention is doing sports.
+
+I think my own experience can testify to this fact. I should make a resume post about it but since my diagnosis a couple of years ago, my quality of life has improved immensely and I attribute that almost entirely to:
+
+* Medication, which I only take occasionally and at quite a low dose, more as a reminder of how I should be feeling
+* Weights: I started going to the gym seriously some two years ago and after using Fitbod for a year and getting used to things, I couldn't stomach the subscription cost anymore and migrated everything to Hevy. Now I go 1-2 times a week most weeks and do a full body session. Lifting weights is positively indicated for everybody but especially for men I think it is beneficial to have strong muscles and put that on the same level as your societal imprint of what your gender presentation should be.
+* Cycling: I was already doing cycling for a couple of year before that with huge benefits to body composition, stamina and mental health but I can't really attribute the changes over the past two years to it.
+
+https://www.sciencedirect.com/science/article/pii/S0149763426005415
+
+---
+
 Goodreads has always been severely neglected and quite frankly a shit website. So it's probably for the better for everybody if the thing is sunsetted or slopped to hell.
 
 The only question is where to move our stuff. Some people say Hardcover, but if I want to keep up with some people I know, I think the destination is going to have to be Storygraph? Or are there promising options for this in ActivityPub/AtProto?
