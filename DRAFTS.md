@@ -1,4 +1,17 @@
 
+---
+
+I built a small markdown viewing application with editor to replace my Obsidian/Tasks setup.
+
+Obsidian Templater is no longer required with LLMs. A skill based sequence of steps is fine for Codex to follow that will also pull my appointments move around my todos and plan my day for me. That was a secondary pass over the template so far, but now I've done away with the templater entirely.
+
+Notestream is built on the idea of why notes shouldn't be shorter and organized as an infinite stream. The best way I generally use notetaking and planning is in a single document where you continue to append things. The only issue is that at some point that single document becomes too long and you would like to have some kind of filtering facilities in there.
+
+In Notestream the huge document is an ordered series of fragments. Each fragment is a markdown document with a front matter. The fragments can either be filtered by a tag or combination of tags, like #book or #daily. And the note view can also be filtered to just show incomplete todos.
+
+It can use a bit more polish, but this was enough for me to move over from Obsidian and get my day to day note taking and task capturing done. That task capturing is also entirely done now on paper and captured/OCR'd by LLM at the end of the day. So creating a list of things to do in a day, is something that goes into my bullet journal.
+
+https://github.com/alper/notestream
 
 ---
 
