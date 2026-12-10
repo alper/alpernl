@@ -1,6 +1,14 @@
 
 ---
 
+An information theory based reading of Death Note is a nice recap of the show condensed to a bytes of information.
+
+This is a funny exercise, but Death Note is a special anime series in how very much it commits to its premise, and how well it lands that. It gets a bit long in the tooth halfway through, but all in all it's very much worth it.
+
+https://gwern.net/death-note-anonymity
+
+---
+
 I built a small markdown viewing application with editor to replace my Obsidian/Tasks setup.
 
 Obsidian Templater is no longer required with LLMs. A skill based sequence of steps is fine for Codex to follow that will also pull my appointments move around my todos and plan my day for me. That was a secondary pass over the template so far, but now I've done away with the templater entirely.
