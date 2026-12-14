@@ -306,3 +306,10 @@ https://eighty-twenty.org/files/Henderson%20-%201982%20-%20Purely%20Functional%2
 https://cses.fi/book/book.pdf
 https://www.eecg.toronto.edu/~jzhu/csc326/readings/iverson.pdf
 https://www.foundationdb.org/files/QuiCK.pdf
+
+---
+
+Transfer
+
+https://spd.berlin/fachausschuesse/fa-8/
+https://web.archive.org/web/20220119200234/https://www.linksfraktion-tempelhof-schoeneberg.de/themen/muehlenberg/
