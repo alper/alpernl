@@ -10,14 +10,6 @@ https://blog.alexewerlof.com/p/coding-is-not-solved
 
 ---
 
-An information theory based reading of Death Note is a nice recap of the show condensed to a bytes of information.
-
-This is a funny exercise, but Death Note is a special anime series in how very much it commits to its premise, and how well it lands that. It gets a bit long in the tooth halfway through, but all in all it's very much worth it.
-
-https://gwern.net/death-note-anonymity
-
----
-
 I built a small markdown viewing application with editor to replace my Obsidian/Tasks setup.
 
 Obsidian Templater is no longer required with LLMs. A skill based sequence of steps is fine for Codex to follow that will also pull my appointments move around my todos and plan my day for me. That was a secondary pass over the template so far, but now I've done away with the templater entirely.
@@ -29,15 +21,6 @@ In Notestream the huge document is an ordered series of fragments. Each fragment
 It can use a bit more polish, but this was enough for me to move over from Obsidian and get my day to day note taking and task capturing done. That task capturing is also entirely done now on paper and captured/OCR'd by LLM at the end of the day. So creating a list of things to do in a day, is something that goes into my bullet journal.
 
 https://github.com/alper/notestream
-
-
----
-
-Smart people who give a shit were as rare as hens teeth before AI and the curretn economic developments haven't exactly made it easier to find them.
-
-In fact attention and care are nothing if not my entire competitive advantage in my job and they will remain that way for the foreseeable future.
-
-https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/
 
 ---
 
@@ -70,14 +53,6 @@ I think my own experience can testify to this fact. I should make a resume post 
 * Cycling: I was already doing cycling for a couple of year before that with huge benefits to body composition, stamina and mental health but I can't really attribute the changes over the past two years to it.
 
 https://www.sciencedirect.com/science/article/pii/S0149763426005415
-
----
-
-Goodreads has always been severely neglected and quite frankly a shit website. So it's probably for the better for everybody if the thing is sunsetted or slopped to hell.
-
-The only question is where to move our stuff. Some people say Hardcover, but if I want to keep up with some people I know, I think the destination is going to have to be Storygraph? Or are there promising options for this in ActivityPub/AtProto?
-
-https://goodereader.com/blog/amazon-news/the-entire-seattle-based-goodreads-engineering-team-has-been-laid-off
 
 ---
 
