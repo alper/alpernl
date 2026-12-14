@@ -1,4 +1,13 @@
 
+
+--- 
+
+Coding is solved only for low effort, low complexity work where there is no need for accountability. What's most surprising is how much work like that there used to be.
+
+For everything else, you still want a highly skilled human in the loop.
+
+https://blog.alexewerlof.com/p/coding-is-not-solved
+
 ---
 
 An information theory based reading of Death Note is a nice recap of the show condensed to a bytes of information.
