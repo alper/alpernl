@@ -16,3 +16,4 @@ categories:
 * We had a tenants meetup of our city block. Landlords really hate it when their tenants are connected to exchange knowledge and organize resistance. Attending the meetup was an interesting lesson in the difficulty of group dynamics and of how community involves also dealing with people you would normally not want to spend any time with.
 * A couple more days of school and then everything is over for the year.
 * I cancelled X Premium because I'm not noticing any uplift to what I'm sharing there. I know that X is bad but since they stopped boosting Musk it's stomachable and pretty much all the discourse still happens over there. Bluesky ain't it (nor will it likely ever become it).
+* We finally put a small tree up because the kids insisted on it.
