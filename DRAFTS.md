@@ -1,5 +1,11 @@
 
 
+---
+
+Forget about Europe competing on the AI front. Let's start competing in the data center game first.
+
+https://crescentro.se/posts/euro-cloud-providers-2026/#fr-6-1
+
 --- 
 
 Coding is solved only for low effort, low complexity work where there is no need for accountability. What's most surprising is how much work like that there used to be.
