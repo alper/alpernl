@@ -1,5 +1,11 @@
 
 
+---
+
+No reason at all that this couldn't also happen in Berlin. More construction and more affordability.
+
+https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents
+
 
 ---
 
