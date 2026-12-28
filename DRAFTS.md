@@ -1,5 +1,12 @@
 
 
+
+---
+
+I think it's good news that the entire field of software engineering is moving up the abstraction stack. That that changes the hiring game entirely is only natural.
+
+https://www.augmentcode.com/blog/how-we-hire-ai-native-engineers-now
+
 ---
 
 Forget about Europe competing on the AI front. Let's start competing in the data center game first.
