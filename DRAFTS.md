@@ -1,4 +1,9 @@
 
+---
+
+The problem with people who have overarching universal morals, is that they consider anything they do fair game under that framework.
+
+https://cybersecuritynews.com/claude-desktop-device-check/
 
 ---
 
