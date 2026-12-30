@@ -1,4 +1,8 @@
 
+Moral superiority means people will do anything they can justify to themselves.
+
+https://cybersecuritynews.com/claude-desktop-device-check/
+
 ---
 
 I agree that strings are bad. Avoid strings in any serious piece of software.
