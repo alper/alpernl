@@ -8,27 +8,26 @@ categories:
 
 ## Traveling
 
-- Amsterdam in October
-- Spain in November
 - Japan in 2027?
 
 ## Doing
 
-- [Wanikani level 29](https://www.wanikani.com/level/29) and a bit of Duolingo
+- [Wanikani level 34](https://www.wanikani.com/level/34) and a bit of Duolingo Spanish
 - [Road cycling](https://www.strava.com/athletes/3476127)
+- [Speed skating](https://bsv92-speedskating.de)
 - Gym
 
 ## Reading
 
 - The Power Broker: Robert Moses and the Fall of New York
-- De vrijgemaakte Ortjes (The Wee Free Men)
 - The Mirror and the Light
+- [Hedwig!](https://www.goodreads.com/book/show/61688838-hedwig)
 
 [Goodreads](https://www.goodreads.com/author/show/15956224.Alper_u_un)
 
 ## Watching
 
-- The Bear S5
 - Critical Role: Campaign 4
+- Ginny & Georgia ~~S3~~ S1
 
 [Trakt](https://trakt.tv/users/alpercugun)

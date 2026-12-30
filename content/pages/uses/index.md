@@ -24,30 +24,30 @@ categories:
 - IKEA standing desk
 - Orient Kamasu Mako III
 - Vitra desk organizer
-- Lamy Safari fountain pen
+- Kaweco Sport + Pentel Orenz 0.3mm
+- Hobonichi Cousin - [Colors: Black and Clear Blue](https://www.1101.com/store/techo/en/2027/pc/detail_cover/cc22_colorsblack/) (with just [Memo Pads](https://www.1101.com/store/techo/en/2027/pc/detail_toolstoys/tt_memo_c/))
 
 ### Home
 
 - Cartel Contra 40% keyboard
-- Logitech G500s mouse
+- Razer Cobra
 - Håg Capisco chair
 - IKEA tiny desk
 
 ## Software
 
-- [Obsidian](https://obsidian.md)
-- Code & [Zed](https://zed.dev) & [Helix](https://helix-editor.com)
+- [Notestream](https://github.com/alper/notestream)
+- [Zed](https://zed.dev) & [Helix](https://helix-editor.com)
 - [Ghostty](https://obsidian.md)
-- Claude Code
-- [Fantastical](https://flexibits.com/fantastical)
+- [Rex](https://www.superlogical.com/rex) + [OMP](https://omp.sh) + [Codex](https://chatgpt.com/codex/)
+- [Notion Calendar](https://www.notion.com/product/calendar)
 - [Things](https://culturedcode.com/things/)
 - [Bear](https://bear.app)
-- [Homebrew](https://brew.sh)
 - [Aerospace](https://github.com/nikitabobko/AeroSpace)
 - [John's Background Switcher](https://johnsad.ventures/software/backgroundswitcher/)
 - [Hex](https://hex.kitlangton.com)
 - [Maccy](https://maccy.app)
-- [Raycast](https://www.raycast.com)
+- [Tinycast](https://tinycast.dev)
 - [Amphetamine](https://apps.apple.com/de/app/amphetamine/id937984704?l=en-GB&mt=12)
 - [CleanShot X](https://cleanshot.com)
 - [gg](https://github.com/gulbanana/gg)

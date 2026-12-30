@@ -8,8 +8,8 @@ Angaben gemäß §5 TMG und §18 MStV
 ```
 Alper Cugun
 ℅ Choco Communications GmbH
-Wrangelstraße 100
-10997 Berlin
+Torstraße 49
+10119 Berlin
 Deutschland
 ```
 
